@@ -560,7 +560,7 @@ where
     }
 
     /// Returns the set of chains tracked in full mode together with its memoized hash, or `None` if
-    /// every chain is implicitely in full-mode (e.g. on validator).
+    /// every chain is implicitly in full-mode (e.g. on validator).
     fn tracked_full_chains(&self) -> Option<Arc<Hashed<ChainIdSet>>> {
         let chain_modes = self.chain_modes.as_ref()?;
         let full = chain_modes

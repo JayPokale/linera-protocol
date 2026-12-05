@@ -913,7 +913,7 @@ where
         Ok(())
     }
 
-    /// Sends an error response to all requestors.
+    /// Sends an error response to all requesters.
     fn send_err(requests: Vec<PendingRequest>, err: impl Into<async_graphql::Error>) {
         let err = err.into();
         for request in requests {
